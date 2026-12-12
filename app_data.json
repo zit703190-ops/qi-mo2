@@ -1,0 +1,1043 @@
+{
+  "meta": {
+    "factor": {
+      "year": 2022,
+      "source": "環境部《2024 版淨零綠生活行動指引》（2022 年數據；來源註明交通部運輸研究所）"
+    },
+    "circuity": 1.3
+  },
+  "factors": {
+    "walk": 0.0,
+    "bicycle": 0.0,
+    "car": 0.104,
+    "electricCar": 0.04,
+    "moto": 0.079,
+    "electricMoto": 0.017,
+    "cityBus": 0.078,
+    "electricBus": 0.034,
+    "coach": 0.077
+  },
+  "names": {
+    "walk": "步行",
+    "bicycle": "自行車",
+    "car": "自用燃油小客車",
+    "electricCar": "自用電動小客車",
+    "moto": "燃油機車",
+    "electricMoto": "電動機車",
+    "cityBus": "燃油市區公車",
+    "electricBus": "電動市區公車",
+    "coach": "燃油公路客運"
+  },
+  "towns": [
+    {
+      "name": "苗栗市",
+      "lat": 24.5602,
+      "lng": 120.8214
+    },
+    {
+      "name": "頭份市",
+      "lat": 24.687,
+      "lng": 120.91
+    },
+    {
+      "name": "竹南鎮",
+      "lat": 24.6857,
+      "lng": 120.876
+    },
+    {
+      "name": "後龍鎮",
+      "lat": 24.615,
+      "lng": 120.789
+    },
+    {
+      "name": "通霄鎮",
+      "lat": 24.489,
+      "lng": 120.677
+    },
+    {
+      "name": "苑裡鎮",
+      "lat": 24.441,
+      "lng": 120.649
+    },
+    {
+      "name": "卓蘭鎮",
+      "lat": 24.314,
+      "lng": 120.824
+    },
+    {
+      "name": "造橋鄉",
+      "lat": 24.638,
+      "lng": 120.863
+    },
+    {
+      "name": "西湖鄉",
+      "lat": 24.58,
+      "lng": 120.75
+    },
+    {
+      "name": "頭屋鄉",
+      "lat": 24.575,
+      "lng": 120.898
+    },
+    {
+      "name": "公館鄉",
+      "lat": 24.499,
+      "lng": 120.82
+    },
+    {
+      "name": "大湖鄉",
+      "lat": 24.419,
+      "lng": 120.864
+    },
+    {
+      "name": "泰安鄉",
+      "lat": 24.44,
+      "lng": 120.98
+    },
+    {
+      "name": "銅鑼鄉",
+      "lat": 24.489,
+      "lng": 120.786
+    },
+    {
+      "name": "三義鄉",
+      "lat": 24.412,
+      "lng": 120.77
+    },
+    {
+      "name": "南庄鄉",
+      "lat": 24.597,
+      "lng": 121.0
+    },
+    {
+      "name": "獅潭鄉",
+      "lat": 24.535,
+      "lng": 120.93
+    },
+    {
+      "name": "三灣鄉",
+      "lat": 24.653,
+      "lng": 120.95
+    }
+  ],
+  "routes": [
+    {
+      "from": "苗栗市",
+      "to": "頭份市",
+      "km": 17.0,
+      "source": "key"
+    },
+    {
+      "from": "苗栗市",
+      "to": "竹南鎮",
+      "km": 19.0,
+      "source": "key"
+    },
+    {
+      "from": "苗栗市",
+      "to": "後龍鎮",
+      "km": 9.0,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "通霄鎮",
+      "km": 21.6,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "苑裡鎮",
+      "km": 28.5,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "卓蘭鎮",
+      "km": 35.6,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "造橋鄉",
+      "km": 12.5,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "西湖鄉",
+      "km": 9.8,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "頭屋鄉",
+      "km": 10.3,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "公館鄉",
+      "km": 8.0,
+      "source": "key"
+    },
+    {
+      "from": "苗栗市",
+      "to": "大湖鄉",
+      "km": 25.0,
+      "source": "key"
+    },
+    {
+      "from": "苗栗市",
+      "to": "泰安鄉",
+      "km": 27.1,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "銅鑼鄉",
+      "km": 11.3,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "三義鄉",
+      "km": 22.5,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "南庄鄉",
+      "km": 24.1,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "獅潭鄉",
+      "km": 14.7,
+      "source": "estimate"
+    },
+    {
+      "from": "苗栗市",
+      "to": "三灣鄉",
+      "km": 21.6,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "竹南鎮",
+      "km": 5.0,
+      "source": "key"
+    },
+    {
+      "from": "頭份市",
+      "to": "後龍鎮",
+      "km": 19.0,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "通霄鎮",
+      "km": 41.9,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "苑裡鎮",
+      "km": 49.4,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "卓蘭鎮",
+      "km": 55.1,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "造橋鄉",
+      "km": 9.4,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "西湖鄉",
+      "km": 26.1,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "頭屋鄉",
+      "km": 16.3,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "公館鄉",
+      "km": 25.0,
+      "source": "key"
+    },
+    {
+      "from": "頭份市",
+      "to": "大湖鄉",
+      "km": 40.0,
+      "source": "key"
+    },
+    {
+      "from": "頭份市",
+      "to": "泰安鄉",
+      "km": 36.9,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "銅鑼鄉",
+      "km": 32.9,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "三義鄉",
+      "km": 43.8,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "南庄鄉",
+      "km": 17.6,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "獅潭鄉",
+      "km": 22.1,
+      "source": "estimate"
+    },
+    {
+      "from": "頭份市",
+      "to": "三灣鄉",
+      "km": 7.2,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "後龍鎮",
+      "km": 15.3,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "通霄鎮",
+      "km": 38.6,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "苑裡鎮",
+      "km": 46.3,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "卓蘭鎮",
+      "km": 54.2,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "造橋鄉",
+      "km": 7.1,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "西湖鄉",
+      "km": 22.5,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "頭屋鄉",
+      "km": 16.3,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "公館鄉",
+      "km": 24.0,
+      "source": "key"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "大湖鄉",
+      "km": 40.0,
+      "source": "key"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "泰安鄉",
+      "km": 38.1,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "銅鑼鄉",
+      "km": 30.8,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "三義鄉",
+      "km": 41.9,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "南庄鄉",
+      "km": 20.7,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "獅潭鄉",
+      "km": 22.9,
+      "source": "estimate"
+    },
+    {
+      "from": "竹南鎮",
+      "to": "三灣鄉",
+      "km": 10.8,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "通霄鎮",
+      "km": 23.4,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "苑裡鎮",
+      "km": 31.2,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "卓蘭鎮",
+      "km": 43.8,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "造橋鄉",
+      "km": 10.3,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "西湖鄉",
+      "km": 7.2,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "頭屋鄉",
+      "km": 15.4,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "公館鄉",
+      "km": 17.3,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "大湖鄉",
+      "km": 30.0,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "泰安鄉",
+      "km": 35.6,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "銅鑼鄉",
+      "km": 18.2,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "三義鄉",
+      "km": 29.5,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "南庄鄉",
+      "km": 27.9,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "獅潭鄉",
+      "km": 21.8,
+      "source": "estimate"
+    },
+    {
+      "from": "後龍鎮",
+      "to": "三灣鄉",
+      "km": 21.9,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "苑裡鎮",
+      "km": 7.9,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "卓蘭鎮",
+      "km": 31.8,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "造橋鄉",
+      "km": 32.6,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "西湖鄉",
+      "km": 16.3,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "頭屋鄉",
+      "km": 31.6,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "公館鄉",
+      "km": 18.9,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "大湖鄉",
+      "km": 26.6,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "泰安鄉",
+      "km": 40.5,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "銅鑼鄉",
+      "km": 14.3,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "三義鄉",
+      "km": 16.5,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "南庄鄉",
+      "km": 45.3,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "獅潭鄉",
+      "km": 33.9,
+      "source": "estimate"
+    },
+    {
+      "from": "通霄鎮",
+      "to": "三灣鄉",
+      "km": 43.0,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "卓蘭鎮",
+      "km": 29.5,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "造橋鄉",
+      "km": 40.0,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "西湖鄉",
+      "km": 24.1,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "頭屋鄉",
+      "km": 38.1,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "公館鄉",
+      "km": 24.0,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "大湖鄉",
+      "km": 28.5,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "泰安鄉",
+      "km": 43.6,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "銅鑼鄉",
+      "km": 19.3,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "三義鄉",
+      "km": 16.5,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "南庄鄉",
+      "km": 51.4,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "獅潭鄉",
+      "km": 39.4,
+      "source": "estimate"
+    },
+    {
+      "from": "苑裡鎮",
+      "to": "三灣鄉",
+      "km": 50.1,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "造橋鄉",
+      "km": 47.1,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "西湖鄉",
+      "km": 39.7,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "頭屋鄉",
+      "km": 39.0,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "公館鄉",
+      "km": 26.7,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "大湖鄉",
+      "km": 16.1,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "泰安鄉",
+      "km": 27.5,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "銅鑼鄉",
+      "km": 25.8,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "三義鄉",
+      "km": 15.9,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "南庄鄉",
+      "km": 47.0,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "獅潭鄉",
+      "km": 34.9,
+      "source": "estimate"
+    },
+    {
+      "from": "卓蘭鎮",
+      "to": "三灣鄉",
+      "km": 51.7,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "西湖鄉",
+      "km": 17.1,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "頭屋鄉",
+      "km": 10.2,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "公館鄉",
+      "km": 20.9,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "大湖鄉",
+      "km": 31.7,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "泰安鄉",
+      "km": 32.5,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "銅鑼鄉",
+      "km": 23.8,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "三義鄉",
+      "km": 34.9,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "南庄鄉",
+      "km": 19.0,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "獅潭鄉",
+      "km": 17.3,
+      "source": "estimate"
+    },
+    {
+      "from": "造橋鄉",
+      "to": "三灣鄉",
+      "km": 11.6,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "頭屋鄉",
+      "km": 19.5,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "公館鄉",
+      "km": 14.9,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "大湖鄉",
+      "km": 27.7,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "泰安鄉",
+      "km": 36.4,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "銅鑼鄉",
+      "km": 14.0,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "三義鄉",
+      "km": 24.4,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "南庄鄉",
+      "km": 33.0,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "獅潭鄉",
+      "km": 24.5,
+      "source": "estimate"
+    },
+    {
+      "from": "西湖鄉",
+      "to": "三灣鄉",
+      "km": 28.3,
+      "source": "estimate"
+    },
+    {
+      "from": "頭屋鄉",
+      "to": "公館鄉",
+      "km": 15.0,
+      "source": "estimate"
+    },
+    {
+      "from": "頭屋鄉",
+      "to": "大湖鄉",
+      "km": 23.0,
+      "source": "estimate"
+    },
+    {
+      "from": "頭屋鄉",
+      "to": "泰安鄉",
+      "km": 22.3,
+      "source": "estimate"
+    },
+    {
+      "from": "頭屋鄉",
+      "to": "銅鑼鄉",
+      "km": 19.3,
+      "source": "estimate"
+    },
+    {
+      "from": "頭屋鄉",
+      "to": "三義鄉",
+      "km": 29.0,
+      "source": "estimate"
+    },
+    {
+      "from": "頭屋鄉",
+      "to": "南庄鄉",
+      "km": 13.8,
+      "source": "estimate"
+    },
+    {
+      "from": "頭屋鄉",
+      "to": "獅潭鄉",
+      "km": 7.2,
+      "source": "estimate"
+    },
+    {
+      "from": "頭屋鄉",
+      "to": "三灣鄉",
+      "km": 13.2,
+      "source": "estimate"
+    },
+    {
+      "from": "公館鄉",
+      "to": "大湖鄉",
+      "km": 15.0,
+      "source": "key"
+    },
+    {
+      "from": "公館鄉",
+      "to": "泰安鄉",
+      "km": 22.7,
+      "source": "estimate"
+    },
+    {
+      "from": "公館鄉",
+      "to": "銅鑼鄉",
+      "km": 4.7,
+      "source": "estimate"
+    },
+    {
+      "from": "公館鄉",
+      "to": "三義鄉",
+      "km": 14.2,
+      "source": "estimate"
+    },
+    {
+      "from": "公館鄉",
+      "to": "南庄鄉",
+      "km": 27.6,
+      "source": "estimate"
+    },
+    {
+      "from": "公館鄉",
+      "to": "獅潭鄉",
+      "km": 15.4,
+      "source": "estimate"
+    },
+    {
+      "from": "公館鄉",
+      "to": "三灣鄉",
+      "km": 28.1,
+      "source": "estimate"
+    },
+    {
+      "from": "大湖鄉",
+      "to": "泰安鄉",
+      "km": 15.6,
+      "source": "estimate"
+    },
+    {
+      "from": "大湖鄉",
+      "to": "銅鑼鄉",
+      "km": 14.4,
+      "source": "estimate"
+    },
+    {
+      "from": "大湖鄉",
+      "to": "三義鄉",
+      "km": 12.4,
+      "source": "estimate"
+    },
+    {
+      "from": "大湖鄉",
+      "to": "南庄鄉",
+      "km": 31.3,
+      "source": "estimate"
+    },
+    {
+      "from": "大湖鄉",
+      "to": "獅潭鄉",
+      "km": 18.9,
+      "source": "estimate"
+    },
+    {
+      "from": "大湖鄉",
+      "to": "三灣鄉",
+      "km": 35.7,
+      "source": "estimate"
+    },
+    {
+      "from": "泰安鄉",
+      "to": "銅鑼鄉",
+      "km": 26.5,
+      "source": "estimate"
+    },
+    {
+      "from": "泰安鄉",
+      "to": "三義鄉",
+      "km": 27.9,
+      "source": "estimate"
+    },
+    {
+      "from": "泰安鄉",
+      "to": "南庄鄉",
+      "km": 22.8,
+      "source": "estimate"
+    },
+    {
+      "from": "泰安鄉",
+      "to": "獅潭鄉",
+      "km": 15.2,
+      "source": "estimate"
+    },
+    {
+      "from": "泰安鄉",
+      "to": "三灣鄉",
+      "km": 31.0,
+      "source": "estimate"
+    },
+    {
+      "from": "銅鑼鄉",
+      "to": "三義鄉",
+      "km": 11.3,
+      "source": "estimate"
+    },
+    {
+      "from": "銅鑼鄉",
+      "to": "南庄鄉",
+      "km": 32.2,
+      "source": "estimate"
+    },
+    {
+      "from": "銅鑼鄉",
+      "to": "獅潭鄉",
+      "km": 20.1,
+      "source": "estimate"
+    },
+    {
+      "from": "銅鑼鄉",
+      "to": "三灣鄉",
+      "km": 32.0,
+      "source": "estimate"
+    },
+    {
+      "from": "三義鄉",
+      "to": "南庄鄉",
+      "km": 40.4,
+      "source": "estimate"
+    },
+    {
+      "from": "三義鄉",
+      "to": "獅潭鄉",
+      "km": 27.6,
+      "source": "estimate"
+    },
+    {
+      "from": "三義鄉",
+      "to": "三灣鄉",
+      "km": 42.1,
+      "source": "estimate"
+    },
+    {
+      "from": "南庄鄉",
+      "to": "獅潭鄉",
+      "km": 12.8,
+      "source": "estimate"
+    },
+    {
+      "from": "南庄鄉",
+      "to": "三灣鄉",
+      "km": 10.4,
+      "source": "estimate"
+    },
+    {
+      "from": "獅潭鄉",
+      "to": "三灣鄉",
+      "km": 17.3,
+      "source": "estimate"
+    }
+  ]
+}
